@@ -1,0 +1,86 @@
+{
+  "title": "Finish the project brief",
+  "steps": [
+    "Open the draft",
+    "Add the project timeline",
+    "Share the brief"
+  ],
+  "minutes": 25,
+  "choices": [
+    {
+      "reason": "Overwhelmed",
+      "first": {
+        "label": "Two-minute start",
+        "tip": "Try just the first action. Stop when the timer ends if that feels enough.",
+        "why": "A short interval gives you a clear place to stop, even if the work is unfinished.",
+        "minutes": 2
+      },
+      "next": {
+        "label": "One small step",
+        "tip": "Do only the step below. You can decide what comes next afterwards.",
+        "why": "One concrete action reduces the number of choices you have to keep in mind.",
+        "minutes": 5
+      }
+    },
+    {
+      "reason": "Unsure where to begin",
+      "first": {
+        "label": "One small step",
+        "tip": "Do only the step below. You can decide what comes next afterwards.",
+        "why": "One concrete action reduces the number of choices you have to keep in mind.",
+        "minutes": 5
+      },
+      "next": {
+        "label": "Clear one uncertainty",
+        "tip": "If someone else has the answer, save the question and switch to work that can move.",
+        "why": "A single unanswered question can stand in the way of a whole task.",
+        "minutes": 2
+      }
+    },
+    {
+      "reason": "Low energy",
+      "first": {
+        "label": "Set up first",
+        "tip": "Put the relevant materials in front of you. Leave a one-line note about where to start.",
+        "why": "Getting the materials ready gives you a visible starting point for the next session.",
+        "minutes": 2
+      },
+      "next": {
+        "label": "Easier entry point",
+        "tip": "This leaves your original steps in place.",
+        "why": "You can make useful progress without taking on the hardest part first.",
+        "minutes": 3
+      }
+    },
+    {
+      "reason": "Distracted",
+      "first": {
+        "label": "Quiet workspace",
+        "tip": "Silence alerts and close unrelated tabs. Use Capture thought if something else comes up.",
+        "why": "Fewer competing cues can make it easier to keep track of the next action.",
+        "minutes": 5
+      },
+      "next": {
+        "label": "Two-minute start",
+        "tip": "Try just the first action. Stop when the timer ends if that feels enough.",
+        "why": "A short interval gives you a clear place to stop, even if the work is unfinished.",
+        "minutes": 2
+      }
+    },
+    {
+      "reason": "Bored",
+      "first": {
+        "label": "Five-minute challenge",
+        "tip": "Choose one small result you can see in five minutes. A rough version counts.",
+        "why": "A specific finish line can make an open-ended task easier to approach.",
+        "minutes": 5
+      },
+      "next": {
+        "label": "One small step",
+        "tip": "Do only the step below. You can decide what comes next afterwards.",
+        "why": "One concrete action reduces the number of choices you have to keep in mind.",
+        "minutes": 5
+      }
+    }
+  ]
+}

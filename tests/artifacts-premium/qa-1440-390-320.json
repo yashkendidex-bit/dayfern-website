@@ -1,0 +1,108 @@
+{
+  "checkedAt": "2026-12-27T07:46:34.732Z",
+  "origin": "http://127.0.0.1:4180",
+  "routes": 16,
+  "widths": [
+    1440,
+    390,
+    320
+  ],
+  "passed": 76,
+  "scans": 10,
+  "syntheticSignups": 3,
+  "issues": [
+    "1440 interruption, recovery and planning: The input did not match the regular expression /Held for later/. Input:  'HELD FOR LATER'",
+    "1440 / page: axe label-content-name-mismatch [serious] [[\"li[data-state=\\\"current\\\"] > button[type=\\\"button\\\"]\"],[\"button[aria-label=\\\"Open full Today capture\\\"]\"]]",
+    "390 interruption, recovery and planning: The input did not match the regular expression /Held for later/. Input:  'HELD FOR LATER'",
+    "390 / page: axe label-content-name-mismatch [serious] [[\"li[data-state=\\\"current\\\"] > button[type=\\\"button\\\"]\"],[\"button[aria-label=\\\"Open full Today capture\\\"]\"]]",
+    "320 interruption, recovery and planning: The input did not match the regular expression /Held for later/. Input:  'HELD FOR LATER'"
+  ],
+  "scanRecords": [
+    {
+      "width": 1440,
+      "path": "/",
+      "context": "page",
+      "rules": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "targets": [
+            [
+              "li[data-state=\"current\"] > button[type=\"button\"]"
+            ],
+            [
+              "button[aria-label=\"Open full Today capture\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "path": "/pricing",
+      "context": "page",
+      "rules": []
+    },
+    {
+      "width": 1440,
+      "path": "/features",
+      "context": "page",
+      "rules": []
+    },
+    {
+      "width": 1440,
+      "path": "/features/focus",
+      "context": "page",
+      "rules": []
+    },
+    {
+      "width": 1440,
+      "path": "/guides/return-after-a-call",
+      "context": "page",
+      "rules": []
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "context": "join dialog",
+      "rules": []
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "context": "page",
+      "rules": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "targets": [
+            [
+              "li[data-state=\"current\"] > button[type=\"button\"]"
+            ],
+            [
+              "button[aria-label=\"Open full Today capture\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "path": "/pricing",
+      "context": "page",
+      "rules": []
+    },
+    {
+      "width": 390,
+      "path": "/method",
+      "context": "page",
+      "rules": []
+    },
+    {
+      "width": 390,
+      "path": "/help",
+      "context": "page",
+      "rules": []
+    }
+  ]
+}
